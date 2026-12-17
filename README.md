@@ -38,6 +38,9 @@ bash ./scripts/MG-sLSTM/PEMS_03.sh
 
 Hyperparameters for each dataset are set in the corresponding script. The main entry point is `run_longExp.py`.
 
+- `data_provider/`: data loaders for MG-sLSTM
+- `data_provider_mr/`: data loaders for MR-MG-sLSTMNet
+
 ## Citation
 Paper details will be added after publication.
 
