@@ -1,0 +1,13 @@
+# Tested setups: PyTorch 2.1.0 / Python 3.10 / CUDA 12.1, or PyTorch 2.3.0 / Python 3.12 / CUDA 12.1.
+# An NVIDIA GPU with the CUDA toolkit (nvcc) is required: the MG-sLSTM cell is compiled as a CUDA extension on first run.
+torch
+numpy==1.26.4
+pandas
+scikit-learn
+matplotlib
+einops
+tqdm==4.66.1
+ninja
+dacite==1.8.1
+omegaconf==2.3.0
+torchmetrics==1.3.0
